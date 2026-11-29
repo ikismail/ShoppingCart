@@ -75,7 +75,7 @@
 		<security:intercept-url pattern="/login"
 			access="permitAll" />
 		<security:intercept-url pattern="/cart/**"
-			access="permitAll" />
+			access="isAuthenticated()" />
 		<security:intercept-url pattern="/get*/**"
 			access="hasAnyRole('ROLE_ADMIN','ROLE_USER')" />
 		<security:intercept-url pattern="/admin*/**"
